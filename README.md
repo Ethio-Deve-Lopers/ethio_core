@@ -1,39 +1,63 @@
-<!-- 
-This README describes the package. If you publish this package to pub.dev,
-this README's contents appear on the landing page for your package.
 
-For information about how to write a good package README, see the guide for
-[writing package pages](https://dart.dev/tools/pub/writing-package-pages). 
+# Ethio Core
 
-For general information about developing packages, see the Dart guide for
-[creating packages](https://dart.dev/guides/libraries/create-packages)
-and the Flutter guide for
-[developing packages and plugins](https://flutter.dev/to/develop-packages). 
--->
+**The foundational utility library for Ethiopian software development.**
 
-TODO: Put a short description of the package here that helps potential users
-know whether this package might be useful for them.
+`ethio_core` is an open-source Dart package designed to provide reusable utilities and common functionality for applications built for Ethiopia.
 
-## Features
+It is the first package in the **EthioDev** ecosystem, an initiative to build reliable, locally relevant developer tools for Ethiopia.
 
-TODO: List what your package can do. Maybe include images, gifs, or videos.
+## Vision
 
-## Getting started
+Our goal is to make it easier for developers to build software that understands Ethiopian data, formats, and local requirements.
 
-TODO: List prerequisites and provide or point to information on how to
-start using the package.
+## Planned Features
+
+- Ethiopian phone number utilities.
+- Ethiopian Birr (ETB) currency formatting.
+- Common Ethiopian data models.
+- Number formatting utilities.
+- Shared validation utilities.
+
+> Features will be implemented and documented as they become stable and tested.
+
+## Getting Started
+
+This package is currently under development.
+
+Once published, install it using:
+
+```bash
+dart pub add ethio_core
+```
 
 ## Usage
 
-TODO: Include short and useful examples for package users. Add longer examples
-to `/example` folder. 
+Usage examples will be added as individual features become available.
 
-```dart
-const like = 'sample';
-```
+## EthioDev Ecosystem
 
-## Additional information
+`ethio_core` is part of the larger EthioDev initiative.
 
-TODO: Tell users more about the package: where to find more information, how to 
-contribute to the package, how to file issues, what response they can expect 
-from the package authors, and more.
+Future projects may include:
+
+- `ethio_calendar`
+- `ethio_locale`
+- `ethio_ui`
+- Cross-language developer specifications.
+
+## Contributing
+
+Contributions, suggestions, bug reports, and feedback are welcome.
+
+Please read our contribution guidelines before submitting a pull request.
+
+## License
+
+This project is licensed under the Apache License 2.0.
+
+## Project Status
+
+<text>
+Early development — APIs and features may change.
+</text>
